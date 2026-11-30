@@ -21,6 +21,9 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-11-30 (0.50.2 "Sambro Island")
+- Nothing to change in the template. No database migration. An upgraded installation stays in Full mode; a new one starts in Simple after its setup. Switch on Settings, General (Mode card), or fix it with TASMOFLEET_UI_MODE (simple or full) (#1051)
+- Simple mode: a lighter TasmoFleet for everyday use that hides Policy, TasmoFleet backup, the Audit log, the Sign-in and Advanced tabs and the Roles card; every page still opens by its address and every check works the same (#1051); a cancel during the OTA URL step no longer flashes the device (#1360); a secret typed again for a new broker, sign-in provider, webhook or mail server is used there (#1361); settings say what to enter and a refused save stays unsaved (#1357, #1358); audit log summaries for sign-in, roles and device edits in words (#1359)
 ### 2026-11-30 (0.50.1 "Sambro Island")
 - Nothing to change in the template. No database migration. Audit retention and the minimum backup age are shown in whole days; stored values and environment variables keep their form (8760h) (#1114)
 - Settings in plain words: retention in days, one "Needs restart" badge, the container configuration as one table on Advanced, About without the config dump (#1114); MQTT, notifications and discovery in plain words, connection tests answer in sentences (#1115); Sign-in tab in plain names, the "Confirm it's you" dialog as one sentence (#1116)
