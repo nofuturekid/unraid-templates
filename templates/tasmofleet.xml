@@ -21,6 +21,9 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-11-30 (0.50.1 "Sambro Island")
+- Nothing to change in the template. No database migration. Audit retention and the minimum backup age are shown in whole days; stored values and environment variables keep their form (8760h) (#1114)
+- Settings in plain words: retention in days, one "Needs restart" badge, the container configuration as one table on Advanced, About without the config dump (#1114); MQTT, notifications and discovery in plain words, connection tests answer in sentences (#1115); Sign-in tab in plain names, the "Confirm it's you" dialog as one sentence (#1116)
 ### 2026-11-29 (0.50.0 "Sambro Island")
 - Nothing to change in the template. No database migration. Old links to System settings ?tab=discovery and ?tab=firmware open General: the scan and discovery are on "Network &amp; discovery", the firmware settings on "Advanced" (#1113)
 - System settings in six tabs, a refused save opens the tab of the first problem and the save bar names the changed tabs on phones too (#1113); Device MQTT passwords grouped by reason, only devices that need you as rows (#1117); Audit log and user activity in sentences (#1118); Add user keeps what you typed across the password confirmation (#1148); TasmoFleet backup page in short sentences, weekday picker on one line (#1119); setup no longer suggests the Docker bridge /16 its scan cannot cover (#1325)
