@@ -21,6 +21,9 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-11-30 (0.51.0 "Cape Bruny")
+- Nothing to change in the template. No database migration. Delete on a device is a dialog with one choice, "Also delete its backups", off by default (#1123)
+- The console confirmation shows the command with its value and keeps secrets masked (#1329); readable console replies and labelled quick buttons (#1121); short backup rows, Retry only on the latest failure (#1124, #1196); a Partial badge for backups without their files (#1197); deleted files in a fold (#1246); the scan's found-nothing page (#1129); Add by address and import in plain words (#1130); Restart says when the device is back (#1123)
 ### 2026-11-30 (0.50.2 "Sambro Island")
 - Nothing to change in the template. No database migration. An upgraded installation stays in Full mode; a new one starts in Simple after its setup. Switch on Settings, General (Mode card), or fix it with TASMOFLEET_UI_MODE (simple or full) (#1051)
 - Simple mode: a lighter TasmoFleet for everyday use that hides Policy, TasmoFleet backup, the Audit log, the Sign-in and Advanced tabs and the Roles card; every page still opens by its address and every check works the same (#1051); a cancel during the OTA URL step no longer flashes the device (#1360); a secret typed again for a new broker, sign-in provider, webhook or mail server is used there (#1361); settings say what to enter and a refused save stays unsaved (#1357, #1358); audit log summaries for sign-in, roles and device edits in words (#1359)
