@@ -21,6 +21,10 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-02 (0.52.0 "Roter Sand")
+- Nothing to change in the template. No database migration
+- Updates and policy pages in plain words: New update, the Firmware and release pages, the policy rules table, history and revert dialog (#1134, #1135, #1136, #1137, #1144); New rule opens on the templates (#1141); a shorter Deviating devices page on a phone (#1142, #907); policy rules can be reordered with the keyboard and by touch (#1138); no New update on the dashboard while updates are switched off (#1326)
+- Security: a device's stored web password is no longer sent to a host that does not ask for one before the device is recognised (#1409)
 ### 2026-12-02 (0.51.2 "Cape Bruny")
 - Nothing to change in the template. No database migration
 - Devices, Device backups opens on the devices that need attention, and on All when there are none; 25 devices per page, filter chips with 0 hidden, plain column names, a one-line storage summary (#1127)
