@@ -21,6 +21,9 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-02 (0.51.2 "Cape Bruny")
+- Nothing to change in the template. No database migration
+- Devices, Device backups opens on the devices that need attention, and on All when there are none; 25 devices per page, filter chips with 0 hidden, plain column names, a one-line storage summary (#1127)
 ### 2026-12-02 (0.51.1 "Cape Bruny")
 - Nothing to change in the template. No database migration. Backups of development builds are decoded from this release on; older backups stay as they are (#1334)
 - The device Settings form in plain words, two columns, Tasmota options folded (#1120); Replace device in three steps and the Edit form in plain words, its two dead checkboxes work (#1122, #1130); retrying the stored MQTT password never writes back an older one (#1122, security); backups of development builds can be compared, values of such a copy hidden (#1334); which backups can be compared (#1125); backup deletions name the backups (#1126); a New address for MQTT-only devices after confirmation (#1338); the header names a reported IP that differs from the stored address (#1333)
