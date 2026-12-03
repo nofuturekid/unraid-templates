@@ -21,6 +21,10 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-03 (0.53.0 "Point Reyes")
+- Nothing to change in the template. No database migration
+- Flows with fewer steps: Restart and Power on or off from the device list ask in a dialog instead of a page of their own (#1145); bulk results in plain words, failed and skipped devices first (#1131, #1339); Activity shows why a device failed on its row, with the log under it (#1147, #1243); the device header stays in view as one line and the overview tiles are one compact row (#1305)
+- A device that moved to another address shows its new IP within about ten minutes (#1410, #1333); a topic check that lost the broker connection fails instead of reporting a short list as complete (#1439, security); a scan ignores an all-zero Wi-Fi MAC (#1364); Restore keeps accepted risks (#1415); a device name with a comma is one policy exception (#1366, #1484)
 ### 2026-12-03 (0.52.1 "Roter Sand")
 - Nothing to change in the template. No database migration. A device reached through NAT or a reverse proxy at an address that is not its own and stored by its Tasmota hostname needs SetOption128 1 from this release on (#1456)
 - Make compliant in plain words with a help line per setting and on a rule's own page (#1139, #1239, #1241, thanks @Noschvie); GPIO templates in plain words and moved to Devices, Templates (#1143, #1457); a device on safeboot or minimal firmware is said so on its page (#1328, thanks @Noschvie); changing a device's address resets its network facts (#1404)
