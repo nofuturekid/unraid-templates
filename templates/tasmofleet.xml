@@ -21,6 +21,10 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-03 (0.52.1 "Roter Sand")
+- Nothing to change in the template. No database migration. A device reached through NAT or a reverse proxy at an address that is not its own and stored by its Tasmota hostname needs SetOption128 1 from this release on (#1456)
+- Make compliant in plain words with a help line per setting and on a rule's own page (#1139, #1239, #1241, thanks @Noschvie); GPIO templates in plain words and moved to Devices, Templates (#1143, #1457); a device on safeboot or minimal firmware is said so on its page (#1328, thanks @Noschvie); changing a device's address resets its network facts (#1404)
+- Security: a change sent over HTTP goes only to the device it is meant for, and the web password only to a host that asks for it (#1395, #1438); the size limit on the backup decoder's output now holds (#1406, thanks @Beehtrix)
 ### 2026-12-02 (0.52.0 "Roter Sand")
 - Nothing to change in the template. No database migration
 - Updates and policy pages in plain words: New update, the Firmware and release pages, the policy rules table, history and revert dialog (#1134, #1135, #1136, #1137, #1144); New rule opens on the templates (#1141); a shorter Deviating devices page on a phone (#1142, #907); policy rules can be reordered with the keyboard and by touch (#1138); no New update on the dashboard while updates are switched off (#1326)
