@@ -21,6 +21,11 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-04 (0.54.0 "Kinnaird Head")
+- Nothing to change in the template. Migration 0055 adds four tables for the firmware builder; no existing data is changed
+- Firmware workshop, stage 1: upload your own build files (user_config_override.h, platformio_tasmota_cenv.ini, CA headers) as a build profile; the optional builder container (tasmofleet-builder, off by default) builds a Tasmota image that goes to devices behind the same chip family check as an uploaded image. Without a builder nothing changes (#895, #896, thanks @Noschvie)
+- Updating to your own firmware no longer ends as failed when the device runs the new build, and a failed update puts the device's own OtaUrl back (#1546)
+- One Tasmota version order everywhere; a release candidate counts as older than its release (#1054)
 ### 2026-12-04 (0.53.3 "Point Reyes")
 - Nothing to change in the template. No database migration
 - Writes finish even when you leave the page: bulk backup clean-ups, Cancel batch and Cancel job, Refresh identity, the device-name notice, the stored table sort and the What's new mark complete once accepted (#1516)
