@@ -21,6 +21,10 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-04 (0.53.3 "Point Reyes")
+- Nothing to change in the template. No database migration
+- Writes finish even when you leave the page: bulk backup clean-ups, Cancel batch and Cancel job, Refresh identity, the device-name notice, the stored table sort and the What's new mark complete once accepted (#1516)
+- Texts with a count are kept as whole sentences, one per count form; they read as before (#1513)
 ### 2026-12-04 (0.53.2 "Point Reyes")
 - Nothing to change in the template. No database migration
 - Device backups filter like the device list (search, Chip, Tag), and a selection holds across pages and filters (#1198, thanks @Noschvie); restore asks one decision with three plain consequences and one tick (#1128)
