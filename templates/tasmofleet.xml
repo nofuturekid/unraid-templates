@@ -21,6 +21,11 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-04 (0.53.2 "Point Reyes")
+- Nothing to change in the template. No database migration
+- Device backups filter like the device list (search, Chip, Tag), and a selection holds across pages and filters (#1198, thanks @Noschvie); restore asks one decision with three plain consequences and one tick (#1128)
+- Security: a write over HTTP to a device stored by hostname resolves the name once, so the MAC check and the write reach the same host (#1461, thanks @Beehtrix)
+- Fixes: a refused days value in Settings keeps its unit, Sign-in mode shows its restart note in its label row (#1375); the Remove confirmation of a subscribed browser reads the same in its dialog and on its page (#1262), both thanks @Beehtrix
 ### 2026-12-04 (0.53.1 "Point Reyes")
 - Nothing to change in the template. No database migration
 - Fewer steps: New update on one page with a device filter, steps in order and one count (#1146); the rule editor with a closed Applies to, Save always in reach and a warning before you leave unsaved edits (#1140, #1076); scheduled backup runs listed in Activity, each with its own page (#1242, thanks @Noschvie)
