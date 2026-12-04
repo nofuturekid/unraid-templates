@@ -21,6 +21,10 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-04 (0.53.1 "Point Reyes")
+- Nothing to change in the template. No database migration
+- Fewer steps: New update on one page with a device filter, steps in order and one count (#1146); the rule editor with a closed Applies to, Save always in reach and a warning before you leave unsaved edits (#1140, #1076); scheduled backup runs listed in Activity, each with its own page (#1242, thanks @Noschvie)
+- Fixes: bulk results say "Settings changed" for a Backlog that sets a value and "Done" for every Restart (#1492); a new Add proposal is no longer removed by a reused number (#1411); secret.key is written completely or not at all (#1363); settings saves use the device's current SaveData (#1413); the drift view shows changed timers and Sleep (#1414); MQTT replies after a failed Backlog (#1362), all thanks @Beehtrix; identity retries end a day after the refusal (#1491, thanks @Noschvie); no WARN for a page the browser cancelled (#1498)
 ### 2026-12-03 (0.53.0 "Point Reyes")
 - Nothing to change in the template. No database migration
 - Flows with fewer steps: Restart and Power on or off from the device list ask in a dialog instead of a page of their own (#1145); bulk results in plain words, failed and skipped devices first (#1131, #1339); Activity shows why a device failed on its row, with the log under it (#1147, #1243); the device header stays in view as one line and the overview tiles are one compact row (#1305)
