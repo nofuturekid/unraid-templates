@@ -17,6 +17,8 @@
   <PostArgs/>
   <Requires>TasmoFleet 0.54.0 or later. This builder does nothing on its own.</Requires>
   <Changes>
+### 2026-12-05 (0.55.0 "Jeddah Light")
+- Nothing to change in the template. The builder now reports healthy to Docker and Unraid without exposing its token to build code (#1563), and builds Tasmota's development branch for profiles that follow it (#898). If you added --security-opt no-new-privileges to Extra Parameters, also add --no-healthcheck
 ### 2026-12-05 (0.54.0 "Kinnaird Head")
 - First version of this template: the optional firmware builder for TasmoFleet's firmware workshop (#895, #896)
 </Changes>

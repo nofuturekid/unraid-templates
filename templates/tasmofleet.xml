@@ -21,6 +21,10 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-05 (0.55.0 "Jeddah Light")
+- Nothing to change in the template. Migration 0056 adds the rebuild switch to build profiles and each build's Tasmota commit and version; no other data changes
+- Firmware builder, stage 2: a build profile can build the newest commit of Tasmota's development branch on request, and the image is offered as "Built (development): ...", never preselected; release profiles can rebuild themselves for each new Tasmota release (a switch per profile, off by default; no device is updated by it) (#898, thanks @Noschvie). Development builds need tasmofleet-builder 0.55.0: update it too
+- A second TasmoFleet server on the same data directory refuses to start (#1552); the Devices list keeps the keyboard focus during live refreshes (#1568)
 ### 2026-12-05 (0.54.1 "Kinnaird Head")
 - Nothing to change in the template. No database migration
 - Firmware builder: built images are offered to the right devices, the device's own build first, and custom firmware only to devices of its chip family (#897); build profiles from a shared part plus a part per device (#1049); a built image appears in custom firmware only after its size, checksum and chip family passed, and every build end is in the audit log (#1550); the builder guide points Unraid users to its template in Community Apps (#1551)
