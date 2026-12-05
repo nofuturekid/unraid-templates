@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>tasmofleet-builder</Name>
+  <Repository>nofuturekid/tasmofleet-builder:latest</Repository>
+  <Registry>https://hub.docker.com/r/nofuturekid/tasmofleet-builder</Registry>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://forums.unraid.net/topic/201022-support-tasmofleet/</Support>
+  <Project>https://github.com/hellwand/tasmofleet</Project>
+  <Overview>OPTIONAL add-on for TasmoFleet, amd64 only (there is no arm64 image). TasmoFleet works without it; install it only if you want TasmoFleet to build your own Tasmota firmware.[br][br]The builder compiles a Tasmota release with PlatformIO for one build profile at a time, behind an HTTP API that needs a bearer token. Only TasmoFleet calls it; it has no web UI. The profile's build scripts run inside this container, so keep it on a private network: the port is published on the Unraid host and reachable from your LAN (never forward it from the router, limit it to TasmoFleet's host), no Docker socket and no other mounts.[br][br]Connecting TasmoFleet: in TasmoFleet (System, Advanced, Firmware builder) set the address to the IP address of the Unraid server, such as http://192.168.1.20:8095, and the same token as here. TasmoFleet refuses plain http:// to a host name with a dot (such as tower.local). A TasmoFleet container on br0 reaches the host port only when Unraid's "Host access to custom networks" is on; otherwise put both containers on one custom Docker network and use http://tasmofleet-builder:8095. Over http:// the token and the Wi-Fi and MQTT passwords cross your LAN unencrypted; a builder on another host belongs behind a TLS reverse proxy.[br][br]The first build of each chip family downloads the Tasmota sources and the toolchain from the internet (several hundred MB to a few GB). Delete the cache folder after you remove a profile you do not trust. Do not open this container's console while a build you do not trust may run: the console carries the token; if you did, set a new token here and in TasmoFleet. The images it builds are GPL-3.0 (Tasmota). Read https://github.com/hellwand/tasmofleet/blob/main/docs/firmware-builder.md first.</Overview>
+  <Category>HomeAutomation: Tools:</Category>
+  <WebUI/>
+  <TemplateURL>https://raw.githubusercontent.com/nofuturekid/unraid-templates/main/templates/tasmofleet-builder.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/hellwand/tasmofleet/main/assets/branding/unraid-icon.png</Icon>
+  <ExtraParams>--restart=unless-stopped</ExtraParams>
+  <PostArgs/>
+  <Requires>TasmoFleet 0.54.0 or later. This builder does nothing on its own.</Requires>
+  <Changes>
+### 2026-12-05 (0.54.0 "Kinnaird Head")
+- First version of this template: the optional firmware builder for TasmoFleet's firmware workshop (#895, #896)
+</Changes>
+  <Config Name="API port" Target="8095" Default="8095" Mode="tcp" Description="The builder API (container port 8095), plain HTTP with a bearer token on every route. Reach it only from TasmoFleet; do not forward it from the router." Type="Port" Display="always" Required="true" Mask="false">8095</Config>
+  <Config Name="Cache" Target="/cache" Default="/mnt/user/appdata/tasmofleet-builder/cache" Mode="rw" Description="Tasmota clones and PlatformIO toolchains, kept between builds (several GB). Delete it to start clean, for example after removing a profile you do not trust. The container runs as UID/GID 65532 (not nobody 99:100): run 'chown -R 65532:65532 /mnt/user/appdata/tasmofleet-builder' once if the folder is not writable." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/tasmofleet-builder/cache</Config>
+  <Config Name="Work" Target="/work" Default="/mnt/user/appdata/tasmofleet-builder/work" Mode="rw" Description="One directory per build with the profile files and the image; emptied at startup and when a build ends. Needs the same UID/GID 65532 as the cache." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/tasmofleet-builder/work</Config>
+  <Config Name="Token" Target="TASMOFLEET_BUILDER_TOKEN" Default="" Mode="" Description="Bearer token, at least 32 characters (for example the output of 'openssl rand -hex 32'). The builder refuses to start without it. TasmoFleet is given the same value when it uses the builder." Type="Variable" Display="always" Required="true" Mask="true"/>
+  <Config Name="Jobs" Target="TASMOFLEET_BUILDER_JOBS" Default="" Mode="" Description="Parallel compile jobs (pio run -j). Empty: half of the CPUs, at least 1." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="Timeout" Target="TASMOFLEET_BUILDER_TIMEOUT" Default="" Mode="" Description="Longest time of one build including the download of toolchains, a Go duration such as 45m. Empty: 45m." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+</Container>

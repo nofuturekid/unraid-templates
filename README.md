@@ -5,6 +5,7 @@ Unraid Community Applications (CA) templates by nofuturekid. MIT licensed (templ
 | Template | Application |
 | --- | --- |
 | [templates/tasmofleet.xml](templates/tasmofleet.xml) | [tasmofleet](https://github.com/nofuturekid/tasmofleet), Tasmota fleet manager |
+| [templates/tasmofleet-builder.xml](templates/tasmofleet-builder.xml) | [tasmofleet-builder](https://github.com/hellwand/tasmofleet/blob/main/docs/firmware-builder.md), optional firmware builder for TasmoFleet (amd64 only) |
 
 ## Manual install (before it is listed in CA)
 
