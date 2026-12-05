@@ -21,6 +21,10 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-05 (0.54.1 "Kinnaird Head")
+- Nothing to change in the template. No database migration
+- Firmware builder: built images are offered to the right devices, the device's own build first, and custom firmware only to devices of its chip family (#897); build profiles from a shared part plus a part per device (#1049); a built image appears in custom firmware only after its size, checksum and chip family passed, and every build end is in the audit log (#1550); the builder guide points Unraid users to its template in Community Apps (#1551)
+- Fixes: leaving a sign-in page early no longer logs an error (#1549); clearer builder address help, and "Changes since" skips an unreadable device version (#1545)
 ### 2026-12-04 (0.54.0 "Kinnaird Head")
 - Nothing to change in the template. Migration 0055 adds four tables for the firmware builder; no existing data is changed
 - Firmware workshop, stage 1: upload your own build files (user_config_override.h, platformio_tasmota_cenv.ini, CA headers) as a build profile; the optional builder container (tasmofleet-builder, off by default) builds a Tasmota image that goes to devices behind the same chip family check as an uploaded image. Without a builder nothing changes (#895, #896, thanks @Noschvie)
