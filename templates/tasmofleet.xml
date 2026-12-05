@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <Container version="2">
-  <Name>tasmofleet</Name>
+  <Name>TasmoFleet</Name>
   <Repository>nofuturekid/tasmofleet:latest</Repository>
   <Registry>https://hub.docker.com/r/nofuturekid/tasmofleet</Registry>
   <Network>bridge</Network>
