@@ -21,6 +21,10 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-06 (0.55.1 "Jeddah Light")
+- Nothing to change in the template. No database migration
+- "Check for new releases now" also starts the rebuild of firmware builder profiles that follow Tasmota releases (#1585); the update preview no longer calls a move from a newer build down to the release "Already at target" (#1586)
+- A device that changes to another build of the same version has its identity read again soon after it boots, and the Firmware page explains unrecognised firmware in a plain sentence (#1572)
 ### 2026-12-05 (0.55.0 "Jeddah Light")
 - Nothing to change in the template. Migration 0056 adds the rebuild switch to build profiles and each build's Tasmota commit and version; no other data changes
 - Firmware builder, stage 2: a build profile can build the newest commit of Tasmota's development branch on request, and the image is offered as "Built (development): ...", never preselected; release profiles can rebuild themselves for each new Tasmota release (a switch per profile, off by default; no device is updated by it) (#898, thanks @Noschvie). Development builds need tasmofleet-builder 0.55.0: update it too
