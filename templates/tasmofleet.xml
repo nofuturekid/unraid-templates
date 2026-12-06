@@ -21,6 +21,10 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-06 (0.56.0 "Cape Palliser")
+- Nothing to change in the template. No database migration. On Unraid nothing changes in how you sign in
+- The Firmware page explains every skipped device in a plain sentence (#1593)
+- For the Home Assistant app (experimental, not published yet): TasmoFleet opens from the Home Assistant sidebar for Home Assistant administrators (#443)
 ### 2026-12-06 (0.55.1 "Jeddah Light")
 - Nothing to change in the template. No database migration
 - "Check for new releases now" also starts the rebuild of firmware builder profiles that follow Tasmota releases (#1585); the update preview no longer calls a move from a newer build down to the release "Already at target" (#1586)
