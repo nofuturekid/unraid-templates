@@ -21,6 +21,11 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-06 (0.57.0 "Tillamook Rock")
+- Nothing to change in the template. No database migration. The CA certificate for an MQTT broker with your own CA is a setting on System, Settings, MQTT (shown with Use TLS on, empty by default)
+- MQTT over TLS with your own CA; the Broker card and the connection test name an untrusted certificate or a wrong host name (#856)
+- Security: jobs of single sign-on, proxy and Home Assistant admins need a role confirmed within the session limit, notifications are not affected (#1600); proxy users' live-update streams end at their re-check (#1599)
+- The Last restart column no longer jumps (#1601); the safeboot banner names the way back without an upload (#1613)
 ### 2026-12-06 (0.56.1 "Cape Palliser")
 - No database migration. Template texts only: the Overview, Public URL, Trusted proxies and Metrics token descriptions say what the settings do today (behind a reverse proxy with Trusted proxies set, change the WebUI address to http://). They reach only new installs; an existing install keeps its saved template and needs no change
 - The docs, deploy examples (Traefik, Prometheus) and install guide match the HTTPS TasmoFleet serves by default; the Mode card on Settings, General names every page Simple mode hides (#1637)
