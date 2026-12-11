@@ -21,6 +21,10 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-11 (0.59.1 "Lindesnes")
+- Nothing to change in the template. No database migration
+- Larger text on phones (17 px body) and line height 1.5 at every width; desktop pages are a few pixels taller (#1271)
+- A new installation whose container sets the device networks leads its first admin to the setup; installations with devices keep their mode (#1693)
 ### 2026-12-11 (0.59.0 "Lindesnes")
 - Nothing to change in the template. No database migration
 - Text, links, buttons and status colours reach 7:1 contrast in both themes; the focus ring inside menus, segmented controls and text fields is 3 px (#1269)
