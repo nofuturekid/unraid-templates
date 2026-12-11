@@ -21,6 +21,12 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-11 (0.58.0 "Peggys Point")
+- Nothing to change in the template. No database migration
+- Replace device is bound to the board its preview showed (#1417); a restore over HTTP takes its safety and verification backups from the device it checked (#1530, security)
+- Deleting a device with its backups, or deleting backups, finishes when you leave the page (#1534)
+- The Stability card no longer shows a boot loop that did not happen (#1671, thanks @Noschvie)
+- Built with Go 1.27.5 and golang.org/x/net 0.64.0 (security fixes); also #1635, #1540, #1362, #1634, #1369, #1378
 ### 2026-12-06 (0.57.0 "Tillamook Rock")
 - Nothing to change in the template. No database migration. The CA certificate for an MQTT broker with your own CA is a setting on System, Settings, MQTT (shown with Use TLS on, empty by default)
 - MQTT over TLS with your own CA; the Broker card and the connection test name an untrusted certificate or a wrong host name (#856)
