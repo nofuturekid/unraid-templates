@@ -21,6 +21,11 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-11 (0.59.0 "Lindesnes")
+- Nothing to change in the template. No database migration
+- Text, links, buttons and status colours reach 7:1 contrast in both themes; the focus ring inside menus, segmented controls and text fields is 3 px (#1269)
+- Small controls are at least 28 px targets (44 px on a phone), buttons 12 px apart (#1270, #1391)
+- A Power command right after a Backlog that switched the same relay gets its own reply, not the Backlog's echo (#1696); also #1692, #1700, #1698
 ### 2026-12-11 (0.58.0 "Peggys Point")
 - Nothing to change in the template. No database migration
 - Replace device is bound to the board its preview showed (#1417); a restore over HTTP takes its safety and verification backups from the device it checked (#1530, security)
