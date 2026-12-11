@@ -21,6 +21,11 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-11 (0.60.0 "Westerheversand")
+- Nothing to change in the template. Migration 0057 runs on start (additive: every device becomes production)
+- Mark each device as production, development or lab on its Edit page; the device list shows it in an Environment column with a filter, the device header as a tag, and the Offline tile splits its hint by environment (#1335)
+- The device page shows the MQTT host a device uses and flags one that is not the configured broker host (#1330)
+- Optional Tags column in the device list; each tag filters the list (#1006)
 ### 2026-12-11 (0.59.1 "Lindesnes")
 - Nothing to change in the template. No database migration
 - Larger text on phones (17 px body) and line height 1.5 at every width; desktop pages are a few pixels taller (#1271)
