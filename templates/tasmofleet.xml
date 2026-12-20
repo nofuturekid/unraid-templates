@@ -21,6 +21,11 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-20 (0.61.0 "Fanad Head")
+- Nothing to change in the template. Migration 0058 runs on start (additive: every device is placed in the location Home base)
+- New Locations page: list, add, rename and delete the places your devices are in (#1341)
+- With a second location: a Location filter on the device list and Device backups, an optional Location column, the location in the device header and on the Edit page (#1341)
+- Edit tags, environment and location on several devices at once, with a preview; nothing is sent to the devices (#1621, #1341)
 ### 2026-12-11 (0.60.0 "Westerheversand")
 - Nothing to change in the template. Migration 0057 runs on start (additive: every device becomes production)
 - Mark each device as production, development or lab on its Edit page; the device list shows it in an Environment column with a filter, the device header as a tag, and the Offline tile splits its hint by environment (#1335)
