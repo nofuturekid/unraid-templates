@@ -21,6 +21,11 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-21 (0.63.0 "Neist Point")
+- Nothing to change in the template. Migration 0060 runs on start (additive: a new table for finished policy checks)
+- With more than one location the dashboard shows the status of each: OK, Warning, Critical or Unknown, with the reasons (#1343); the same status is on /metrics (#1624)
+- Run now and Check now on the Policy pages work in the background, with progress and Cancel (#1715)
+- Fixes: two relays of one device can be switched one right after the other (#1749), Use device name is no longer refused because of a reading saved in the same moment (#1766)
 ### 2026-12-21 (0.62.0 "Lange Jaap")
 - Nothing to change in the template. Migration 0059 runs on start (additive: every location gets an empty set of expected values)
 - A location can hold expected values (broker, IP ranges, group topics, time, coordinates, firmware address); the device page shows what differs, nothing is sent to a device (#1342)
