@@ -21,6 +21,11 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-21 (0.65.0 "Kõpu")
+- Nothing to change in the template, no migration
+- Backups of devices on Tasmota 16.1.0 are decoded (#1774); your own decode-config in the appdata folder replaces the built-in one after a restart, the About page shows which one runs (#1777)
+- A restore over MQTT also writes the device's files over MQTT when its Tasmota was built with USE_UFILESYS_MQTT (#1066)
+- The policy page shows a setting changed elsewhere at once, also on devices with SetOption4 1 (#781)
 ### 2026-12-21 (0.64.0 "Ar-Men")
 - Nothing to change in the template, no migration
 - The Settings tab of an offline device shows its last known settings from the newest backup, read-only; the same for a device in safeboot or on minimal firmware (#1201, #1614)
