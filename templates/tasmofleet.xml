@@ -21,6 +21,11 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-21 (0.64.0 "Ar-Men")
+- Nothing to change in the template, no migration
+- The Settings tab of an offline device shows its last known settings from the newest backup, read-only; the same for a device in safeboot or on minimal firmware (#1201, #1614)
+- Compare the settings of two devices, also when one is offline: tick both in the list and choose Compare settings (#1202)
+- An available firmware update no longer turns a location to Warning, and its tile names the reasons and opens the list with those devices (#1768)
 ### 2026-12-21 (0.63.0 "Neist Point")
 - Nothing to change in the template. Migration 0060 runs on start (additive: a new table for finished policy checks)
 - With more than one location the dashboard shows the status of each: OK, Warning, Critical or Unknown, with the reasons (#1343); the same status is on /metrics (#1624)
