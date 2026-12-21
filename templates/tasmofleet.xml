@@ -21,6 +21,10 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-21 (0.66.0 "Macquarie")
+- Nothing to change in the template, no migration
+- Mostly groundwork for the Home Assistant app; on Unraid little changes
+- An edge image shows the version it leads to, for example 0.66.0-edge, instead of the last release (#1787)
 ### 2026-12-21 (0.65.0 "Kõpu")
 - Nothing to change in the template, no migration
 - Backups of devices on Tasmota 16.1.0 are decoded (#1774); your own decode-config in the appdata folder replaces the built-in one after a restart, the About page shows which one runs (#1777)
