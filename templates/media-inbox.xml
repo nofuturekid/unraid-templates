@@ -17,6 +17,8 @@
   <PostArgs/>
   <Requires/>
   <Changes>
+### 2026-12-25 (1.0.2)
+- No template change; Media Inbox now exits cleanly on SIGTERM, so Unraid "Update Container" stops the container immediately instead of waiting for DOCKER_TIMEOUT
 ### 2026-12-25 (1.0.1)
 - No template change besides default appdata path (/mnt/cache/appdata/media-inbox); config.json is now written with mode 0600
 ### 2026-12-25 (1.0.0)
