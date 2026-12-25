@@ -17,10 +17,12 @@
   <PostArgs/>
   <Requires/>
   <Changes>
+### 2026-12-25 (1.0.1)
+- No template change besides default appdata path (/mnt/cache/appdata/media-inbox); config.json is now written with mode 0600
 ### 2026-12-25 (1.0.0)
 - First version of this template: multi-arch Media Inbox image from Docker Hub
 </Changes>
   <Config Name="WebUI port" Target="8787" Default="8787" Mode="tcp" Description="Media Inbox web UI and JSON API (container port 8787). Put a TLS reverse proxy in front for HTTPS, PWA installation and OIDC login." Type="Port" Display="always" Required="true" Mask="false">8787</Config>
-  <Config Name="Config" Target="/config" Default="/mnt/user/appdata/media-inbox" Mode="rw" Description="Config, presets, queue and history. Must be writable by UID/GID 99:100 (nobody:users)." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/media-inbox</Config>
+  <Config Name="Config" Target="/config" Default="/mnt/cache/appdata/media-inbox" Mode="rw" Description="Config, presets, queue and history. Must be writable by UID/GID 99:100 (nobody:users)." Type="Path" Display="always" Required="true" Mask="false">/mnt/cache/appdata/media-inbox</Config>
   <Config Name="Downloads" Target="/downloads" Default="/mnt/user/data/media/inbox" Mode="rw" Description="Default download destination (can be changed in Settings; additional base folders can be mounted as extra paths)." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/data/media/inbox</Config>
 </Container>
