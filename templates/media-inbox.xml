@@ -8,7 +8,7 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/nofuturekid/media-inbox/issues</Support>
   <Project>https://github.com/nofuturekid/media-inbox</Project>
-  <Overview>Local web inbox for saving media through browser bookmarklets, a browser extension and PWA sharing.[br][br]Supported URLs are resolved through bundled site modules; gallery and video/audio downloads use typed presets. Overview/list pages open a paginated picker with selectable entries and per-download preset/subfolder controls. The queue and history persist across restarts, with pause/resume/cancel and configurable parallel downloads.[br][br]Optional OIDC authentication (for example Authentik) protects the UI, API and PWA with a long-lived sliding session; an API token without expiry is used by the browser extension and automation. A TLS reverse proxy such as Traefik can run in front for HTTPS and PWA installation.[br][br]The container runs as UID/GID 99:100 (Unraid nobody:users). Config, presets, queue and history live in /config; downloads go to /downloads by default and destinations can be changed in Settings.[br][br]Open the WebUI to configure presets, base folders and optional authentication.</Overview>
+  <Overview>A self-hosted inbox for video, audio and image downloads, for one person or a household. Share a link, choose what you want, and the server downloads it.[br][br]Almost every site works through yt-dlp, which keeps itself up to date. Links come from the web page, the share menu of an Android phone or the browser extension. Downloads survive a restart, and playlists can be picked from a list.[br][br]Accounts are optional: no sign-in, a password for everybody, or an external provider with OpenID Connect such as Authentik.[br][br]The container runs as UID/GID 99:100 (Unraid nobody:users). The database is in /config, finished files go to /downloads.[br][br]Version 2 is a new program and does not read the settings of version 1: start it with an empty /config folder.</Overview>
   <Category>MediaApp:Other</Category>
   <WebUI>http://[IP]:[PORT:8787]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/nofuturekid/unraid-templates/main/templates/media-inbox.xml</TemplateURL>
@@ -17,14 +17,13 @@
   <PostArgs/>
   <Requires/>
   <Changes>
-### 2026-12-25 (1.0.2)
-- No template change; Media Inbox now exits cleanly on SIGTERM, so Unraid "Update Container" stops the container immediately instead of waiting for DOCKER_TIMEOUT
-### 2026-12-25 (1.0.1)
-- No template change besides default appdata path (/mnt/cache/appdata/media-inbox); config.json is now written with mode 0600
-### 2026-12-25 (1.0.0)
-- First version of this template: multi-arch Media Inbox image from Docker Hub
+### 2026-12-27 (2.0.0)
+- Version 2 is a complete rewrite. It needs an empty /config folder: nothing from version 1 is read or converted. Your downloaded files are not touched.
+- New optional settings: folder for unfinished downloads and public address
 </Changes>
-  <Config Name="WebUI port" Target="8787" Default="8787" Mode="tcp" Description="Media Inbox web UI and JSON API (container port 8787). Put a TLS reverse proxy in front for HTTPS, PWA installation and OIDC login." Type="Port" Display="always" Required="true" Mask="false">8787</Config>
-  <Config Name="Config" Target="/config" Default="/mnt/cache/appdata/media-inbox" Mode="rw" Description="Config, presets, queue and history. Must be writable by UID/GID 99:100 (nobody:users)." Type="Path" Display="always" Required="true" Mask="false">/mnt/cache/appdata/media-inbox</Config>
-  <Config Name="Downloads" Target="/downloads" Default="/mnt/user/data/media/inbox" Mode="rw" Description="Default download destination (can be changed in Settings; additional base folders can be mounted as extra paths)." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/data/media/inbox</Config>
+  <Config Name="WebUI port" Target="8787" Default="8787" Mode="tcp" Description="Web page and API. Put a TLS reverse proxy in front for HTTPS, which phones need to install the app and to share links." Type="Port" Display="always" Required="true" Mask="false">8787</Config>
+  <Config Name="Config" Target="/config" Default="/mnt/cache/appdata/media-inbox" Mode="rw" Description="Database and settings. Must be writable by UID/GID 99:100 (nobody:users). Empty for the first start of version 2." Type="Path" Display="always" Required="true" Mask="false">/mnt/cache/appdata/media-inbox</Config>
+  <Config Name="Downloads" Target="/downloads" Default="/mnt/user/data/media/inbox" Mode="rw" Description="Finished downloads. The folders for video, audio and images inside it can be changed in the settings." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/data/media/inbox</Config>
+  <Config Name="Unfinished downloads" Target="/work" Default="" Mode="rw" Description="Optional: folder for unfinished downloads, for example on a fast pool. Without it they are kept in a hidden folder inside the downloads." Type="Path" Display="advanced" Required="false" Mask="false"></Config>
+  <Config Name="Public address" Target="MEDIA_INBOX_PUBLIC_URL" Default="" Mode="" Description="Optional: the address you open in the browser when a reverse proxy is in front, such as https://media-inbox.example.com. Needed for the external sign-in." Type="Variable" Display="advanced" Required="false" Mask="false"></Config>
 </Container>

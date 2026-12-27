@@ -4,7 +4,7 @@ Unraid Community Applications (CA) templates by nofuturekid. MIT licensed (templ
 
 | Template | Application |
 | --- | --- |
-| [templates/media-inbox.xml](templates/media-inbox.xml) | [media-inbox](https://github.com/nofuturekid/media-inbox), local web inbox for media downloads with picker, queue, presets, browser extension, PWA and optional OIDC auth |
+| [templates/media-inbox.xml](templates/media-inbox.xml) | [media-inbox](https://github.com/nofuturekid/media-inbox), self-hosted inbox for video, audio and image downloads, with a browser extension, an app for the phone and optional sign-in |
 | [templates/tasmofleet.xml](templates/tasmofleet.xml) | [tasmofleet](https://github.com/nofuturekid/tasmofleet), Tasmota fleet manager |
 | [templates/tasmofleet-builder.xml](templates/tasmofleet-builder.xml) | [tasmofleet-builder](https://github.com/hellwand/tasmofleet/blob/main/docs/firmware-builder.md), optional firmware builder for TasmoFleet (amd64 only) |
 
