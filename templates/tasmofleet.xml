@@ -21,6 +21,10 @@
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/device-settings.png</Screenshot>
   <Screenshot>https://hellwand.github.io/tasmofleet/assets/policy-editor.png</Screenshot>
   <Changes>
+### 2026-12-29 (0.67.0 "Smalls")
+- Nothing to change in the template, no migration
+- Mostly for the Home Assistant app: it takes the MQTT broker from Home Assistant (#1625)
+- Add devices says that no MQTT broker is set up, instead of "MQTT discovery is switched off" (#1804)
 ### 2026-12-29 (0.66.2 "Macquarie")
 - Nothing to change in the template, no migration
 - The Home Assistant app starts next to the OpenThread Border Router (#1800); on Unraid nothing changes
